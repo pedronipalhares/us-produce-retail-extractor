@@ -1,0 +1,27 @@
+{
+  "name": "US · Produce retail",
+  "hosts": [
+    "marsapi.ams.usda.gov"
+  ],
+  "credentials": [
+    "AMS_API_KEY"
+  ],
+  "steps": [
+    {
+      "name": "us_produce_retail",
+      "args": [],
+      "env": {},
+      "credentials": [
+        "AMS_API_KEY"
+      ],
+      "outputs": {
+        "datasets": [
+          "US_PRODUCE_RETAIL_ADS_WEEKLY.csv",
+          "US_PRODUCE_RETAIL_ADS_WEEKLY_STATUS.csv"
+        ],
+        "assets": []
+      },
+      "required": []
+    }
+  ]
+}
